@@ -10,9 +10,13 @@ Revision 2 (real quality round): the free {verb} slot was locked to
 "cut" so the slots are only metric, result, time and gap, and the
 filled example now follows the formula word for word. 32 words total
 including labels, inside the under-40 cap.
+Revision 3 (independent QC, 2026-12-17): added "by" before {result}
+so the cut reads unambiguously as a reduction, sharpened the example
+metric to "cart abandonment", and lowercased {name} to match the other
+slots; example still follows the formula exactly. 35 words total.
 """
 
-ENTRY = 'Formula: {Name}, {peer} cut {metric} {result} in {time} by fixing {gap} — want the steps? Example: Maya, Petal cut abandonment 18% in 6 weeks by fixing guest checkout — want the steps?'
+ENTRY = 'Formula: {name}, {peer} cut {metric} by {result} in {time} by fixing {gap} — want the steps? Example: Maya, Petal cut cart abandonment by 18% in 6 weeks by fixing guest checkout — want the steps?'
 GATE_MAX = 280
 
 
